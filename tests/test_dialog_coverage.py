@@ -317,6 +317,7 @@ class TestStartPrediction:
             dlg._start_prediction()
         assert dlg._smiles_edit.text() == "c1ccccc1"
         assert dlg._btn_load.isEnabled() is True
+        assert dlg._smiles_edit._readonly is False  # a wrong prediction can be corrected
         assert dlg._btn_predict.isEnabled() is True
         assert dlg._progress is None
 

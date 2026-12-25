@@ -174,7 +174,6 @@ class ImportFromImageDialog(QDialog):
         row2 = QHBoxLayout()
         row2.addWidget(QLabel("SMILES:"))
         self._smiles_edit = QLineEdit()
-        self._smiles_edit.setReadOnly(True)
         self._smiles_edit.setPlaceholderText("Predicted SMILES will appear here…")
         row2.addWidget(self._smiles_edit)
         layout.addLayout(row2)
