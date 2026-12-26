@@ -64,9 +64,9 @@ Copy (or symlink) the `decimer_plugin/` directory into your MoleditPy plugins fo
 
 | OS | Path |
 |---|---|
-| Windows | `%APPDATA%\moleditpy\plugins\decimer_plugin\` |
-| Linux | `~/.config/moleditpy/plugins/decimer_plugin/` |
-| macOS | `~/Library/Application Support/moleditpy/plugins/decimer_plugin/` |
+| Windows | `%USERPROFILE%\.moleditpy\plugins\decimer_plugin\` |
+| Linux | `~/.moleditpy/plugins/decimer_plugin/` |
+| macOS | `~/.moleditpy/plugins/decimer_plugin/` |
 
 Restart MoleditPy. The menu item `File → Import from Image (DECIMER)...` should appear.
 
