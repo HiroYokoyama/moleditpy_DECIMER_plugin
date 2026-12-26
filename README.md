@@ -29,7 +29,7 @@ A [MoleditPy](https://github.com/HiroYokoyama/moleditpy) plugin that imports che
 ### From the MoleditPy plugin store (easiest)
 
 Open the plugin store at  
-**https://hiroyokoyama.github.io/moleditpy-plugins/explorer/?q=DECIMER+Image+Importer**  
+**https://hiroyokoyama.github.io/moleditpy-plugins/explorer/?n=DECIMER+Image+Importer**  
 and follow the download instructions. Then install the Python dependencies below.
 
 ### Python dependencies
